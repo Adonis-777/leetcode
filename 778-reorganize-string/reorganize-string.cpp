@@ -50,6 +50,7 @@ public:
 
         if(!pq.empty()){
             result += pq.top().second;
+            pq.pop();
         }
 
         return result;
