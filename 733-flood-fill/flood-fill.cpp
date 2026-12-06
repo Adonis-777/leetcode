@@ -29,7 +29,7 @@ public:
                 int nc = c + dc[i];
 
                 if(nr >= 0 && nr < m && nc >= 0 && nc < n &&
-                   image[nr][nc] == original) {
+                image[nr][nc] == original) {
 
                     image[nr][nc] = color;
                     q.push({nr, nc});
