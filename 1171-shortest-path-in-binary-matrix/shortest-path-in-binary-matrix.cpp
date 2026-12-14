@@ -13,7 +13,7 @@ public:
     }
     int shortestPathBinaryMatrix(vector<vector<int>>& grid) {
 
-        // condition: int bound and not visited and grid[i][j] = 0
+        // condition: in bound and not visited and grid[i][j] = 0
         // i, j --> {{-1, 0}, {0, 1}, {1, 0}, {0, -1}, {1, 1}, {1, -1}, {-1, 1}, {-1, -1}}
 
         if(grid[0][0] == 1)
